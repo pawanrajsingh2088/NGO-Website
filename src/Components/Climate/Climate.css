@@ -1,0 +1,74 @@
+.climate-page {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f4f8;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.climate-header {
+  background-color: #2e7d32;
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.climate-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.climate-header p {
+  font-size: 1.2rem;
+}
+
+.emergency-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding: 40px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.emergency-card {
+  background-color: white;
+  border-left: 6px solid #d32f2f;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 6px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.emergency-card:hover {
+  transform: translateY(-5px);
+}
+
+.emergency-card h2 {
+  font-size: 1.6rem;
+  color: #d32f2f;
+  margin-bottom: 10px;
+}
+
+.emergency-card p {
+  font-size: 1rem;
+  margin-bottom: 15px;
+}
+
+.emergency-card button {
+  background-color: #388e3c;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.emergency-card button:hover {
+  background-color: #2e7d32;
+}
+

@@ -1,0 +1,174 @@
+.head{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 2vh;
+    padding: 20px;
+}
+.head1{
+    font-size: 4vh;
+    width: 40vw;
+}
+.head1 p{
+    font-size: 12vh;
+    font-weight: 800;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.head1 button{
+    margin-top: 7vh;
+    background-color: #ffd54f;
+    width: 10vw;
+    height: 7vh;
+    font-size: 2vh;
+    font-weight: 700;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.head2 img{
+    width: 55vw;
+    height: 80vh;
+}
+.mission{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3%;
+}
+.miss{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #0097a7;
+    gap: 7vh;
+    width: 30vw;
+    height: 40vh;
+    padding: 3%;
+    color: whitesmoke;
+    border-radius: 20px;
+}
+.miss h1{
+    font-size: 7.5vh;
+}
+.miss p{
+    font-size: 3.5vh;
+}
+.mission img{
+    width: 50vw;
+}
+.headline{
+    font-size: 8vh;
+    margin-top: 5vh;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-bottom: 4vh;
+    margin-left: 4vw;
+}
+.climate{
+    display: flex;
+    gap: 5vw;
+    padding: 1%;
+}
+.topic{
+    background-color: #710c0c;
+    color: white;
+    font-size: 5vh;
+    font-weight: 800;
+    width: 30vw;
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+}
+.climate1 img{
+    width: 30vw;
+    height: 43vh;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+.climate2 img{
+    width: 30vw;
+    height: 43vh;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+.climate1 p{
+    font-size: 3vh;
+    background-color: rgb(226, 191, 191);
+    height: 7vh;
+    font-weight: 600;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    padding-left: 10px;
+}
+.climate2 p{
+    font-size: 3vh;
+    background-color: rgb(226, 191, 191);
+    height: 7vh;
+    font-weight: 600;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    padding-left: 10px;
+}
+
+.contact-section {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.contact-section h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 28px;
+  color: #333;
+}
+
+.contact-section p {
+  text-align: center;
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 15px;
+  color: #444;
+  font-weight: 500;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-top: 5px;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #28a745;
+  outline: none;
+}
+
+.contact-form button {
+  background-color: #28a745;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #218838;
+}

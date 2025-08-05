@@ -1,0 +1,54 @@
+.initiatives-container {
+  padding: 40px 20px;
+  background-color: #f9f9f9;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.initiatives-title {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+.initiatives-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.initiative-card {
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 320px;
+  transition: transform 0.3s ease;
+}
+
+.initiative-card:hover {
+  transform: translateY(-10px);
+}
+
+.initiative-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.initiative-content {
+  padding: 20px;
+}
+
+.initiative-content h2 {
+  font-size: 22px;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.initiative-content p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.5;
+}
